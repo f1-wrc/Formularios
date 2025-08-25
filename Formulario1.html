@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+
+<body>
+
+    <form action="" method="post">
+
+        <h1>Restaurante</h1>
+        <h2>"Los Tanos"</h2>
+
+        <p>Buenas tardes, soy Laureano y quiero pedir reseñas sobre mi emprendiento de cocina y atencion. Me gustaria
+            que
+            seas parte de las opiniones constructivas de los demas. Desde ya muchas gracias. 🥳</p>
+
+        <fieldset>
+            <legend>
+                Datos Personales
+            </legend>
+
+            <label for="nombre">Ingrese su nombre</label>
+            <input type="text" name="nombre" id="nombre">
+
+            <label for="apelido">Ingrese su apelido</label>
+            <input type="text" name="apellido" id="apellido">
+
+            <label for="edad">Ingrese su edad</label>
+            <input type="number" name="edad" id="edad" min="1" max="110">
+
+            <label for="nacimiento">Ingrese su dni</label>
+            <input type="text" name="dni" id="dni">
+        </fieldset>
+
+        <fieldset>
+
+            <legend>Reseñas del restaurante
+
+            </legend>
+
+            <select name="Reseña" id="Reseña">
+                <option value="">Seleccione la reseña</option>
+                <option value="estrellas">⭐</option>
+                <option value="estrellas">⭐⭐</option>
+                <option value="estrellas">⭐⭐⭐</option>
+                <option value="estrellas">⭐⭐⭐⭐</option>
+                <option value="estrellas">⭐⭐⭐⭐⭐</option>
+            </select>
+            <legend>
+                ¿Recomendaria el restaurante a sus amigos?
+            </legend>
+
+            <div>
+
+                <label for="si">si, si quiero</label>
+                <input type="radio" name="recomendacion" id="si" value="si">
+
+                <label for="no">no, no quiero</label>
+                <input type="radio" name="recomendacion" id="no" value="no">
+            </div>
+
+            <fieldset>
+
+                <legend>
+                    Comentario / Sugerencia / Reclamo
+                </legend>
+
+                <label for="mensaje">Escribir el mensaje</label>
+                <textarea name="mensaje" id="mensaje" cols="40" rows="20"></textarea>
+
+                <input type="submit" value="Enviar">
+
+            </fieldset>
+        </fieldset>
+
+    </form>
+
+</body>
+
+</html>

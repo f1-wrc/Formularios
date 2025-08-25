@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+</head>
+
+<body>
+
+    <form action="Destino.js" method="post">
+
+        <h1>La Masía</h1>
+        <h2>Buenas, que tal. Me presento, mi nombre es Laureano y vengo a proponerles reservar una habitación en nuestro
+            hotel, la cantidad de personas por habitaciónes hasta 4. Una oportunicad cómoda y tan única que no te vas a
+            arrepentir</h2>
+
+            <fieldset>
+                <legend>
+                    Datos Personales
+                </legend>
+    
+                <label for="nombre">Ingrese su nombre</label>
+                <input type="text" name="nombre" id="nombre">
+    
+                <label for="apelido">Ingrese su apelido</label>
+                <input type="text" name="apellido" id="apellido">
+    
+                <label for="edad">Ingrese su edad</label>
+                <input type="number" name="edad" id="edad" min="1" max="110">
+    
+                <label for="nacimiento">Ingrese su dni</label>
+                <input type="text" name="dni" id="dni">
+            </fieldset>
+
+        <fieldset>
+            <legend>
+                Fechas del calendario
+            </legend>
+
+
+            <label for="llegada">Ingrese la fecha de llegada</label>
+            <input type="date" name="llegada" id="llegada">
+
+            <div>
+
+                <label for="salida">Ingrese la fecha de salida</label>
+                <input type="date" name="saida" id="salida">
+
+            </div>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>
+                Húespedes
+            </legend>
+
+            <label for="húespedes">Número de húespedes</label>
+            <input type="number" name="huespedes" id="huespedes" min="1" max="4">
+        </fieldset>
+
+        <fieldset>
+            <legend>
+                Tipo de Habitaciones
+            </legend>
+
+            <select name="habitación" id="habitación">
+                <option value="">Seleccione una habitación</option>
+                <option value="habitacion">Individual</option>
+                <option value="habitacion">Doble</option>
+                <option value="habitacion">Suite</option>
+            </select>
+
+        </fieldset>
+
+        <fieldset>
+
+            <legend>
+                Comentario / Sugerencia
+            </legend>
+
+            <label for="mensaje">Escribir el mensaje</label>
+            <textarea name="mensaje" id="mensaje" cols="40" rows="20"></textarea>
+
+            <input type="submit" value="Enviar">
+
+        </fieldset>
+    </form>
+
+</body>
+
+</html>

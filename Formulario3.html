@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+
+<body>
+
+    <form action="Destino.js" method="post">
+
+        <h1>Weatherford</h1>
+
+        <p>¡Bienvenidos a Weatherford, una empresa petrolera!</p>
+
+        <a href="https://www.weatherford.com/"><img src="./Assets/weatherford logo.png" width="600"
+                alt="watherford"></a>
+
+        <fieldset>
+            <legend>
+                Datos personales
+            </legend>
+
+            <label for="nombre">Ingrese su nombre</label>
+            <input type="text" name="nombre" id="nombre">
+
+            <label for="apelido">Ingrese su apellido</label>
+            <input type="text" name="apellido" id="apellido">
+        </fieldset>
+        <fieldset>
+            <div>
+                <select name="empresa" id="empresa">
+                    <option value="">Seleccione una localización</option>
+                    <option value="localidad">EE.UU</option>
+                    <option value="localidad">Argentina</option>
+                    <option value="localidad">Brasil</option>
+                    <option value="localidad">otros</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <fieldset>
+
+            <label for="asunto del mensaje">Seleccione la/s opcion/es de su solicitud</label>
+
+            <label for="asunto del mensaje">Busco trabajo</label>
+            <input type="checkbox" name="asunto" id="asunto">
+
+            <label for="asunto del mensaje">Marketing</label>
+            <input type="checkbox" name="asunto" id="asunto">
+
+            <label for="asunto del mensaje">Proponer herramnientas</label>
+            <input type="checkbox" name="asunto" id="asunto">
+
+            <label for="asunto del mensaje">Reparaciones vehiculares</label>
+            <input type="checkbox" name="asunto" id="asunto">
+
+
+
+
+            <legend>
+                Comentario
+            </legend>
+
+            <p>¿Por qué busca contactarse con nosotros?</p>
+
+            <label for="mensaje">Brindenos la infrmación que tiene para darnos</label>
+            <textarea name="mensaje" id="mensaje" cols="40" rows="20"></textarea>
+
+            
+        </fieldset>
+
+        <div>
+
+            <label for="archivo">Subir un archivo</label>
+
+            <input type="file" name="archivo" id="archivo">
+
+            <input type="submit" value="Contacto">
+        </div>
+
+        <ul>
+            <li>correo:
+                <ul>
+                    <li>pepon7@gmail.com</li>
+                </ul>
+            </li>
+            <li>numero de telefono:
+                <ul>
+                    <li>2991298674</li>
+                </ul>
+            </li>
+            <li>numero de documento
+                <ul>
+                    <li>34.648.089</li>
+                </ul>
+            </li>
+            <li>nombre
+                <ul>
+                    <li>Pepon</li>
+                </ul>
+            </li>
+            <li>apellido
+                <ul>
+                    <li>Luna</li>
+                </ul>
+            </li>
+        </ul>
+
+    </form>
+
+
+</body>
+
+</html>

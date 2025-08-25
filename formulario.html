@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+
+<body>
+
+    <h1>Formularios</h1>
+    <h2>input</h2>
+    <p>Nos sirve para introducir valores. Es decir, entrada de datos</p>
+    <p>Tenemos diferentes inputs, cada uno depende del dato a ingresar</p>
+    <p><strong>1: edad</strong></p>
+    <p><strong>2: dni</strong></p>
+    <p><strong>3: tº ambiente</strong></p>
+    <p><strong>4: lista</strong></p>
+    <p><strong>5: interruptor de encendido/apagado</strong></p>
+    <p>Tipos de entrada</p>
+    <h3>atributo type</h3>
+    <p>definir al tipo de entrada de datos que vamos a utilizar en el input</p>
+    <ul>
+        <li>text: me sirve para agregar un texto (breve). Ej: Nombre, Apellido, etc</li>
+    </ul>
+
+    <form action="destino.js" method="post">
+
+        <label for="Nombre">Ingrese su nombre</label>
+
+        <input type="text" name="Nombre" id="nombre">
+
+        <br><br>
+
+        <label for="email">Ingrese su e-mail</label>
+
+        <input type="email" name="email" id="emil">
+
+        <br><br>
+
+        <label for="clave">Ingrese su clave</label>
+
+        <input type="password" name="clave" id="clave">
+
+        <br><br>
+
+        <label for="edad">Ingrese su edad</label>
+
+        <input type="number" name="edad" id="edad" min="0" max="110">
+
+        <br><br>
+
+        <label for="nacimiento">Ingrese su fecha de nacimient</label>
+
+        <input type="date" name="nacimiento" id="nacimiento">
+
+        <br><br>
+
+        <label for="comida">Ñoquis</label>
+
+        <input type="radio" name="comida" id="comida" value="Ñoquis">
+
+        <br><br>
+
+        <label for="comida1">Fideos con Tuco</label>
+
+        <input type="radio" name="comida" id="comida1" value="Fideos con Tuco">
+
+        <br><br>
+
+        <label for="comida2">Milanesas con Puré</label>
+
+        <input type="radio" name="comida" id="comida2" value="Milanesas con Puré">
+
+        <br><br>
+
+        <label for="deportes">Fútbol</label>
+
+        <input type="checkbox" name="futbol" id="futbol">
+
+        <br><br>
+
+        <label for="deportes">Basket</label>
+
+        <input type="checkbox" name="basket" id="basket">
+
+        <br><br>
+
+        <label for="color">Paleta de Colores</label>
+
+        <input type="color" name="color" id="color">
+
+        <br><br>
+
+        <label for="archivo">Subir un archivo</label>
+
+        <input type="file" name="archivo" id="archivo">
+
+        <h3>Selector de una lista</h3>
+        <p>Me ayuda a elegir un elemento en una lista de opciones</p>
+
+        <label for="equipos">Seleccionar un equipo</label>
+
+        <select name="equipos" id="equipos">
+            <option value="">Seleccione un equipo</option>
+            <option value="River Plate">River Plate</option>
+            <option value="Racing Club">Racing Club</option>
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Enviar">
+
+    </form>
+
+
+    <h2>Organizando los campos</h2>
+
+    <fieldset>
+
+        <legend>
+            Datos Personales
+        </legend>
+
+        <label for="nombre">Ingrese su nombre</label>
+        <input type="text" name="nombre" id="nombre">
+
+        <label for="apellido">ingrese su apellido</label>
+        <input type="text" name="apellido" id="apellido">
+
+        <fieldset>
+
+            <legend>
+                Domicilio
+            </legend>
+
+            <div>
+                <label for="Calle">Ingrese su calle</label>
+                <input type="text" name="calle" id="calle">
+
+                <label for="puerta">Numero de puerta</label>
+                <input type="number" name="puerta" id="puerta" min="1">
+            </div>
+            <div>
+                <label for="Localidad de provinvia">Ingrese la localidad</label>
+                <input type="text" name="localidad" id="localidad">
+
+                <label for="Provincia">Ingrese la provincia</label>
+                <input type="text" name="provincia" id="provincia">
+            </div>
+
+        </fieldset>
+
+    </fieldset>
+
+    <fieldset>
+
+        <legend>
+            Comentario / Sugerencia / Reclamo
+        </legend>
+        <label for="mensaje">Escribir el mensaje</label>
+        <textarea name="mensaje" id="mensaje" cols="20" rows="10"></textarea>
+
+    </fieldset>
+    
+    <fieldset> <!-- placeholder !-->
+        <legend>Gustos Personales</legend>
+        <input type="text" placeholder="Ingrese un Gusto" name="Gustos" id="Gustos">
+    </fieldset>
+
+
+
+
+
+
+
+
+</body>
+
+</html>
